@@ -1,0 +1,6 @@
+{
+  "name": "Radio Bouznika",
+  "description": "Radio Bouznika en direct 24h/24 et 7j/7 : information locale, actualités, sport et événements de la ville de Bouznika près de Casablanca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
